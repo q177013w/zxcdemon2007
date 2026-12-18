@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Khan
+  m_Shader: {fileID: 4800000, guid: 39fb646a2c058aa42b37257a93899c65, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Head:
+        m_Texture: {fileID: 2800000, guid: 67f96ee867f9c9e4caed45cc0b1845d3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Hide:
+        m_Texture: {fileID: 2800000, guid: 623178206ba9c674493505e0fc5ae490, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Land:
+        m_Texture: {fileID: 2800000, guid: c78b110a956dea74aa22c441a985b29e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Sheen: 0.3
+    m_Colors:
+    - _Cloth: {r: 0.08627451, g: 0.25490198, b: 0.41568628, a: 1}
+    - _Coat: {r: 0.32941177, g: 0.14901961, b: 0.09803922, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
