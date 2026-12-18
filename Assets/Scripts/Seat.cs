@@ -34,7 +34,7 @@ public class Seat {
         eye=Node("Взгляд",origin);
         eye.tag="MainCamera";
         var cam=eye.gameObject.AddComponent<Camera>();
-        cam.nearClipPlane=.035f;cam.farClipPlane=350;cam.fieldOfView=62;
+        cam.nearClipPlane=.035f;cam.farClipPlane=4400;cam.fieldOfView=63;
         eye.gameObject.AddComponent<AudioListener>();
         var joint=new Geo();
         joint.Ball(Vector3.zero,Vector3.one*.009f,0xf6d9a8,8,90);

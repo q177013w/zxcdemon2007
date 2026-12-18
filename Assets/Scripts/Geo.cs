@@ -19,6 +19,9 @@ public sealed class Geo {
     public void Point(Vector3 p,Vector3 n,Color32 c,float wave=0){
         pos.Add(p);normals.Add(n);colors.Add(c);uv.Add(new Vector2(wave,0));
     }
+    public void Leaf(Vector3 p,Vector3 n,Color32 c,float u,float v){
+        pos.Add(p);normals.Add(n);colors.Add(c);uv.Add(new Vector2(u,v));
+    }
     public void Face(int a,int b,int c){tris.Add(a);tris.Add(b);tris.Add(c);}
     public int Count=>pos.Count;
     public void Box(Vector3 p,Vector3 size,int c,int glow=0){

@@ -13,9 +13,9 @@ using UnityEngine.XR.OpenXR.Features.Interactions;
 public static class MongolBuild
 {
     const string ScenePath = "Assets/Steppe.unity";
-    [MenuItem("Mongol/Play Quest 3 + MOZA")]
+    [MenuItem("Steppe/Play Quest 3 + MOZA")]
     static void PlayStand() => Play(true);
-    [MenuItem("Mongol/Play Desktop")]
+    [MenuItem("Steppe/Play Desktop")]
     static void PlayPC() => Play(false);
     static void Play(bool stand){
         if(EditorApplication.isPlayingOrWillChangePlaymode)return;
@@ -24,11 +24,11 @@ public static class MongolBuild
         SessionState.SetBool("Mongol.Stand",stand);
         EditorApplication.EnterPlaymode();
     }
-    [MenuItem("Mongol/Configure Windows VR")]
+    [MenuItem("Steppe/Configure Windows VR")]
     public static void Setup()
     {
         const BuildTargetGroup g = BuildTargetGroup.Standalone;
-        PlayerSettings.productName = "Mongol";
+        PlayerSettings.productName = "Steppe";
         PlayerSettings.companyName = "Steppe";
         PlayerSettings.fullScreenMode = FullScreenMode.Windowed;
         PlayerSettings.defaultScreenWidth = 1280;
@@ -69,9 +69,9 @@ public static class MongolBuild
         AssetDatabase.SaveAssets();
         Debug.Log("MONGOL XR HANDS READY");
     }
-    [MenuItem("Mongol/Build Windows x64")]
+    [MenuItem("Steppe/Build Windows x64")]
     public static void Build(){
-        var path=Environment.GetEnvironmentVariable("MONGOL_BUILD") ?? "Build/Mongol.exe";
+        var path=Environment.GetEnvironmentVariable("MONGOL_BUILD") ?? "Build/Steppe.exe";
         var report=BuildPipeline.BuildPlayer(new[]{ScenePath},path,BuildTarget.StandaloneWindows64,BuildOptions.None);
         if(report.summary.result!=UnityEditor.Build.Reporting.BuildResult.Succeeded)throw new Exception("Player build failed");
     }
